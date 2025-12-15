@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ME Imprensa & Assessoria | Comunicação Estratégica</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="./style.css" rel="stylesheet">
+
+    <style>
+        /* Garante que a fonte seja aplicada se o Tailwind falhar */
+        body { font-family: 'Inter', sans-serif; }
+        
+        /* Estilos do Reveal (Scroll Animation) */
+        .reveal {
+            position: relative;
+            transform: translateY(50px);
+            opacity: 0;
+            transition: 1s all ease;
+        }
+        .reveal.active {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        
+        /* Animação do botão WhatsApp */
+        @keyframes bounce-slow {
+            0%, 100% { transform: translateY(-5%); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+            50% { transform: translateY(0); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+        }
+        .animate-bounce-slow {
+            animation: bounce-slow 3s infinite;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-700 antialiased bg-gray-50">
+
+    <nav class="fixed w-full z-50 top-0 start-0 bg-white/90 backdrop-blur-md transition-all duration-300 border-b border-transparent" id="navbar">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4 relative">
+            <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse group">
+                <div class="flex flex-col">
+                    <span class="self-center text-xl font-bold whitespace-nowrap text-brand-900 leading-none">ME Imprensa</span>
+                    <span class="text-xs text-brand-500 uppercase tracking-widest">& Assessoria</span>
+                </div>
+            </a>
+            
+            <button data-collapse-toggle="navbar-sticky" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200" aria-controls="navbar-sticky" aria-expanded="false" onclick="toggleMenu()">
+                <span class="sr-only">Abrir menu principal</span>
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+            
+            <div class="items-center justify-between hidden w-full md:flex md:w-auto md:absolute md:left-1/2 md:-translate-x-1/2" id="navbar-sticky">
+                <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-gray-100 rounded-lg bg-gray-50 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-transparent text-sm uppercase tracking-wide shadow-lg md:shadow-none">
+                    <li><a href="#inicio" class="block py-2 px-3 text-gray-900 rounded hover:text-brand-accent md:p-0 transition-colors">Início</a></li>
+                    <li><a href="#quem-somos" class="block py-2 px-3 text-gray-900 rounded hover:text-brand-accent md:p-0 transition-colors">Quem Somos</a></li>
+                    <li><a href="#o-que-fazemos" class="block py-2 px-3 text-gray-900 rounded hover:text-brand-accent md:p-0 transition-colors">O Que Fazemos</a></li>
+                    <li><a href="#como-atuamos" class="block py-2 px-3 text-gray-900 rounded hover:text-brand-accent md:p-0 transition-colors">Como Atuamos</a></li>
+                    <li><a href="#portfolio" class="block py-2 px-3 text-gray-900 rounded hover:text-brand-accent md:p-0 transition-colors">Portfólio</a></li>
+                    <li><a href="#clientes" class="block py-2 px-3 text-gray-900 rounded hover:text-brand-accent md:p-0 transition-colors">Clientes</a></li>
+                    <li><a href="#contato" class="block py-2 px-3 text-white bg-brand-900 rounded md:bg-transparent md:text-brand-900 md:border md:border-brand-900 md:px-5 md:py-2 md:hover:bg-brand-900 md:hover:text-white transition-all">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="relative min-h-screen flex items-center bg-white overflow-hidden pt-20">
+        <div class="absolute top-0 right-0 w-2/3 h-full bg-brand-50 skew-x-12 translate-x-32 z-0 hidden lg:block"></div>
+        
+        <div class="max-w-screen-xl mx-auto px-4 w-full relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="order-2 lg:order-1 reveal active">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight text-brand-900">
+                        Comunicação estratégica para marcas que precisam ser <span class="relative inline-block text-brand-accent">
+                            ouvidas
+                            <svg class="absolute w-full h-3 -bottom-1 left-0 text-brand-accent/20" viewBox="0 0 100 10" preserveAspectRatio="none">
+                                <path d="M0 5 Q 50 10 100 5" stroke="currentColor" stroke-width="8" fill="none" />
+                            </svg>
+                        </span>.
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 max-w-lg font-light leading-relaxed">
+                        Transformamos mensagens em narrativas. Narrativas em reputação. Reputação em valor.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#o-que-fazemos" class="px-8 py-4 bg-brand-900 text-white font-semibold rounded-lg hover:bg-brand-700 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 text-center">
+                            Nossas Soluções
+                        </a>
+                        <a href="#contato" class="px-8 py-4 bg-white border border-gray-200 text-brand-900 font-semibold rounded-lg hover:border-brand-900 hover:bg-gray-50 transition-all duration-300 text-center flex items-center justify-center gap-2">
+                            Falar com Consultor <i class="fa-solid fa-arrow-right text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="order-1 lg:order-2 reveal delay-200 relative">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+                        <img src="./img/cafe.jpg" alt="ME Imprensa" class="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-brand-900/10"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="w-full h-1 bg-gradient-to-r from-transparent via-brand-accent/30 to-transparent"></div>
+
+    <section id="quem-somos" class="py-24 bg-brand-900 relative">
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden z-0 opacity-10 pointer-events-none">
+            <div class="absolute -top-24 -left-24 w-96 h-96 bg-brand-accent rounded-full blur-3xl"></div>
+            <div class="absolute top-1/2 right-0 w-64 h-64 bg-white rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="max-w-screen-xl mx-auto px-4 relative z-10">
+            <div class="flex flex-col lg:flex-row gap-16">
+                <div class="lg:w-1/3 reveal">
+                    <div class="sticky top-28 bg-white p-8 rounded-2xl shadow-xl">
+                        <h2 class="text-brand-accent font-bold tracking-widest uppercase text-sm mb-2">Quem Somos</h2>
+                        <h3 class="text-4xl font-bold text-brand-900 mb-6 leading-tight">Expertise, Ética e Visão Estratégica.</h3>
+                        <p class="text-gray-500 mb-8">
+                            Mais do que uma agência, somos parceiros de negócio focados na sua reputação.
+                        </p>
+                        <a href="#contato" class="text-brand-900 font-semibold hover:text-brand-accent transition-colors border-b border-brand-900 pb-1">
+                            Conheça nossa equipe
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="lg:w-2/3 space-y-8 reveal delay-100">
+                    <div class="bg-white p-8 md:p-10 rounded-2xl shadow-xl">
+                        <div class="prose prose-lg text-gray-600">
+                            <p class="text-xl font-light text-brand-900 mb-6">
+                                A <strong>ME Imprensa & Assessoria</strong> é uma consultoria especializada em imprensa, PR e gestão de crise. Atuamos de forma moderna e integrada para posicionar empresas, líderes e projetos com clareza, propósito e relevância.
+                            </p>
+                            <p>
+                                Unimos experiência jornalística, visão corporativa e domínio das dinâmicas do mercado para entregar soluções sob medida — sempre com ética, agilidade e foco em resultados.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="p-8 bg-white rounded-2xl shadow-xl border border-transparent hover:border-brand-accent transition-all duration-300">
+                            <i class="fa-solid fa-bullseye text-3xl text-brand-accent mb-4"></i>
+                            <h4 class="font-bold text-brand-900 mb-2">Foco em Resultados</h4>
+                            <p class="text-sm text-gray-600">Estratégias mensuráveis e alinhadas aos objetivos de negócio.</p>
+                        </div>
+                        <div class="p-8 bg-white rounded-2xl shadow-xl border border-transparent hover:border-brand-accent transition-all duration-300">
+                            <i class="fa-solid fa-handshake text-3xl text-brand-accent mb-4"></i>
+                            <h4 class="font-bold text-brand-900 mb-2">Parceria Próxima</h4>
+                            <p class="text-sm text-gray-600">Atendimento personalizado, ágil e transparente.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="w-full h-1 bg-gradient-to-r from-transparent via-brand-accent/30 to-transparent"></div>
+
+    <section id="o-que-fazemos" class="py-24 bg-brand-50">
+        <div class="max-w-screen-xl mx-auto px-4">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-brand-accent font-bold tracking-widest uppercase text-sm mb-2">Nossas Soluções</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-brand-900 mb-4">O Que Fazemos</h3>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="group bg-white p-8 md:p-10 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal border border-transparent hover:border-brand-200">
+                    <div class="flex flex-col md:flex-row gap-6 md:gap-12">
+                        <div class="md:w-1/3">
+                            <h4 class="text-2xl font-bold text-brand-900 mb-2 group-hover:text-brand-accent transition-colors">Assessoria de Imprensa e PR</h4>
+                            <div class="h-1 w-12 bg-brand-100 mt-4 group-hover:w-full group-hover:bg-brand-accent transition-all duration-500 rounded-full"></div>
+                        </div>
+                        <div class="md:w-2/3">
+                            <p class="text-lg text-gray-700 mb-6 leading-relaxed">Construímos presença qualificada na mídia, conectando histórias a jornalistas e veículos de forma estratégica.</p>
+                            <div class="bg-gray-50 p-5 rounded-xl border-l-4 border-brand-accent">
+                                <p class="text-sm text-gray-600"><strong class="text-brand-900 block mb-1 text-xs uppercase tracking-wider font-bold">Entregas</strong> produção de pautas, releases, artigos, relacionamento ativo, acompanhamento de entrevistas e análise de resultados.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group bg-white p-8 md:p-10 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal border border-transparent hover:border-brand-200">
+                    <div class="flex flex-col md:flex-row gap-6 md:gap-12">
+                        <div class="md:w-1/3">
+                            <h4 class="text-2xl font-bold text-brand-900 mb-2 group-hover:text-brand-accent transition-colors">Gestão de Crise e Reputação</h4>
+                            <div class="h-1 w-12 bg-brand-100 mt-4 group-hover:w-full group-hover:bg-red-500 transition-all duration-500 rounded-full"></div>
+                        </div>
+                        <div class="md:w-2/3">
+                            <p class="text-lg text-gray-700 mb-6 leading-relaxed">Apoiamos organizações em momentos sensíveis, prevenindo riscos e protegendo a imagem institucional.</p>
+                            <div class="bg-gray-50 p-5 rounded-xl border-l-4 border-red-500">
+                                <p class="text-sm text-gray-600"><strong class="text-brand-900 block mb-1 text-xs uppercase tracking-wider font-bold">Atuação</strong> diagnóstico, protocolos, mensagens oficiais, monitoramento de mídia e reconstrução pós-crise.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group bg-white p-8 md:p-10 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal border border-transparent hover:border-brand-200">
+                    <div class="flex flex-col md:flex-row gap-6 md:gap-12">
+                        <div class="md:w-1/3">
+                            <h4 class="text-2xl font-bold text-brand-900 mb-2 group-hover:text-brand-accent transition-colors">Conteúdo Estratégico</h4>
+                            <div class="h-1 w-12 bg-brand-100 mt-4 group-hover:w-full group-hover:bg-purple-500 transition-all duration-500 rounded-full"></div>
+                        </div>
+                        <div class="md:w-2/3">
+                            <p class="text-lg text-gray-700 mb-6 leading-relaxed">Criamos narrativas que refletem a essência de cada marca.</p>
+                            <div class="bg-gray-50 p-5 rounded-xl border-l-4 border-purple-500">
+                                <p class="text-sm text-gray-600"><strong class="text-brand-900 block mb-1 text-xs uppercase tracking-wider font-bold">Produção</strong> textos institucionais, artigos, releases, discursos, roteiros e conteúdo digital.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group bg-white p-8 md:p-10 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal border border-transparent hover:border-brand-200">
+                    <div class="flex flex-col md:flex-row gap-6 md:gap-12">
+                        <div class="md:w-1/3">
+                            <h4 class="text-2xl font-bold text-brand-900 mb-2 group-hover:text-brand-accent transition-colors">Media Training</h4>
+                            <div class="h-1 w-12 bg-brand-100 mt-4 group-hover:w-full group-hover:bg-orange-500 transition-all duration-500 rounded-full"></div>
+                        </div>
+                        <div class="md:w-2/3">
+                            <p class="text-lg text-gray-700 mb-6 leading-relaxed">Treinamentos personalizados para líderes que precisam comunicar com clareza, segurança e impacto.</p>
+                            <div class="bg-gray-50 p-5 rounded-xl border-l-4 border-orange-500">
+                                <p class="text-sm text-gray-600"><strong class="text-brand-900 block mb-1 text-xs uppercase tracking-wider font-bold">Foco</strong> postura, presença, mensagens-chave e simulações de entrevistas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group bg-white p-8 md:p-10 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal border border-transparent hover:border-brand-200">
+                    <div class="flex flex-col md:flex-row gap-6 md:gap-12 items-center">
+                        <div class="md:w-1/3 w-full">
+                            <h4 class="text-2xl font-bold text-brand-900 mb-2 group-hover:text-brand-accent transition-colors">Comunicação Corporativa</h4>
+                            <div class="h-1 w-12 bg-brand-100 mt-4 group-hover:w-full group-hover:bg-emerald-500 transition-all duration-500 rounded-full"></div>
+                        </div>
+                        <div class="md:w-2/3 w-full">
+                            <p class="text-lg text-gray-700 leading-relaxed">Apoio estratégico para alinhar mensagens internas e externas, fortalecer posicionamento e qualificar relacionamentos institucionais.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="w-full h-1 bg-gradient-to-r from-transparent via-brand-accent/30 to-transparent"></div>
+
+    <section id="como-atuamos" class="py-24 bg-brand-900 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-accent opacity-10 rounded-full blur-[100px] -mr-32 -mt-32"></div>
+        <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-brand-accent opacity-5 rounded-full blur-[100px] -ml-32 -mb-32"></div>
+
+        <div class="max-w-screen-xl mx-auto px-4 relative z-10">
+            <div class="flex flex-col lg:flex-row gap-16 items-start">
+                <div class="lg:w-1/3 reveal">
+                    <div class="sticky top-28">
+                        <h2 class="text-brand-accent font-bold tracking-widest uppercase text-sm mb-2">Nossa Metodologia</h2>
+                        <h3 class="text-4xl font-bold text-white mb-6 leading-tight">Como Atuamos</h3>
+                        <p class="text-gray-400 mb-8 text-lg">
+                            Um processo estruturado para garantir que sua marca tenha voz e relevância no mercado.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="lg:w-2/3 w-full reveal delay-100">
+                    <div class="flex flex-col">
+                        <div class="group flex gap-6 p-8 border-b border-white/10 hover:bg-white/5 transition-all duration-300 rounded-xl">
+                            <div class="flex-shrink-0">
+                                <div class="w-12 h-12 rounded-full border border-brand-accent/30 text-brand-accent flex items-center justify-center font-bold text-xl group-hover:bg-brand-accent group-hover:text-white transition-all duration-300">1</div>
+                            </div>
+                            <div class="flex items-center">
+                                <p class="text-xl md:text-2xl font-light text-gray-200 group-hover:text-white transition-colors">Atendimento próximo e personalizado</p>
+                            </div>
+                        </div>
+                        <div class="group flex gap-6 p-8 border-b border-white/10 hover:bg-white/5 transition-all duration-300 rounded-xl">
+                            <div class="flex-shrink-0">
+                                <div class="w-12 h-12 rounded-full border border-brand-accent/30 text-brand-accent flex items-center justify-center font-bold text-xl group-hover:bg-brand-accent group-hover:text-white transition-all duration-300">2</div>
+                            </div>
+                            <div class="flex items-center">
+                                <p class="text-xl md:text-2xl font-light text-gray-200 group-hover:text-white transition-colors">Estratégia baseada em análise de contexto</p>
+                            </div>
+                        </div>
+                        <div class="group flex gap-6 p-8 border-b border-white/10 hover:bg-white/5 transition-all duration-300 rounded-xl">
+                            <div class="flex-shrink-0">
+                                <div class="w-12 h-12 rounded-full border border-brand-accent/30 text-brand-accent flex items-center justify-center font-bold text-xl group-hover:bg-brand-accent group-hover:text-white transition-all duration-300">3</div>
+                            </div>
+                            <div class="flex items-center">
+                                <p class="text-xl md:text-2xl font-light text-gray-200 group-hover:text-white transition-colors">Narrativas consistentes e alinhadas ao propósito</p>
+                            </div>
+                        </div>
+                        <div class="group flex gap-6 p-8 border-b border-white/10 hover:bg-white/5 transition-all duration-300 rounded-xl">
+                            <div class="flex-shrink-0">
+                                <div class="w-12 h-12 rounded-full border border-brand-accent/30 text-brand-accent flex items-center justify-center font-bold text-xl group-hover:bg-brand-accent group-hover:text-white transition-all duration-300">4</div>
+                            </div>
+                            <div class="flex items-center">
+                                <p class="text-xl md:text-2xl font-light text-gray-200 group-hover:text-white transition-colors">Relacionamento ativo com imprensa e stakeholders</p>
+                            </div>
+                        </div>
+                        <div class="group flex gap-6 p-8 border-b border-transparent hover:bg-white/5 transition-all duration-300 rounded-xl">
+                            <div class="flex-shrink-0">
+                                <div class="w-12 h-12 rounded-full border border-brand-accent/30 text-brand-accent flex items-center justify-center font-bold text-xl group-hover:bg-brand-accent group-hover:text-white transition-all duration-300">5</div>
+                            </div>
+                            <div class="flex items-center">
+                                <p class="text-xl md:text-2xl font-light text-gray-200 group-hover:text-white transition-colors">Agilidade, precisão e transparência em cada entrega</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="w-full h-1 bg-gradient-to-r from-transparent via-brand-accent/30 to-transparent"></div>
+
+    <section id="portfolio" class="py-24 bg-white">
+        <div class="max-w-screen-xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 reveal">
+                <div>
+                    <h2 class="text-brand-accent font-bold tracking-widest uppercase text-sm mb-2">Cases</h2>
+                    <h3 class="text-3xl font-bold text-gray-900">Destaques Recentes</h3>
+                </div>
+                <a href="#contato" class="hidden md:inline-flex items-center text-brand-900 font-semibold hover:text-brand-accent transition-colors mt-4 md:mt-0">
+                    Quero ser um case <i class="fa-solid fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+
+            <div class="flex flex-col gap-16">
+
+                <div class="flex flex-col md:flex-row gap-8 items-stretch reveal delay-100">
+                    <div class="w-full md:w-1/3 flex-none">
+                        <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer h-full min-h-[320px]">
+                            <img src="./img/ari2024.jpeg" alt="Prêmio Ari" class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700">
+                            <div class="absolute inset-0 bg-black/60 group-hover:bg-black/40 transition-colors duration-300"></div>
+                            <div class="absolute bottom-0 left-0 p-8 w-full">
+                                <span class="text-brand-accent text-xs font-bold tracking-wider uppercase mb-2 block">Assessoria de Imprensa</span>
+                                <h4 class="text-white text-xl font-bold mb-2">Prêmio ARI 2024</h4>
+                                <p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+                                    1º lugar
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="w-full md:w-2/3 relative">
+                        <div class="bg-brand-75 p-8 md:p-10 rounded-2xl h-full flex flex-col justify-center relative overflow-hidden border border-brand-200 shadow-sm">
+                            <div class="absolute top-0 right-0 w-40 h-40 bg-brand-accent/15 rounded-full blur-3xl -mr-16 -mt-16 pointer-events-none"></div>
+                            <div class="relative z-10">
+                                <p class="text-brand-900/80 leading-relaxed text-lg">
+                                    Na condição de gerente de Comunicação da Universidade Luterana do Brasil (Ulbra), o diretor da ME Imprensa & Assessoria, Marcelo Ermel, conquistou o <strong class="text-brand-900">1º lugar</strong> do Prêmio ARI de Assessoria de Imprensa 2024, na categoria Gestão Privada, com o case “O Maior Abrigo do RS”. A distinção é o reconhecimento máximo da Associação Riograndense de Imprensa do RS ao trabalho das assessorias de comunicação. 
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row gap-8 items-stretch reveal delay-200">
+                    <div class="w-full md:w-1/3 flex-none">
+                        <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer h-full min-h-[320px]">
+                            <img src="./img/ari2025.jpeg" alt="Prêmio AR" class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700">
+                            <div class="absolute inset-0 bg-black/60 group-hover:bg-black/40 transition-colors duration-300"></div>
+                            <div class="absolute bottom-0 left-0 p-8 w-full">
+                                <span class="text-brand-accent text-xs font-bold tracking-wider uppercase mb-2 block">Assessoria de Imprensa</span>
+                                <h4 class="text-white text-xl font-bold mb-2">Prêmio ARI 2025</h4>
+                                <p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+                                    Gestão Privada
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="w-full md:w-2/3 relative">
+                        <div class="bg-brand-75 p-8 md:p-10 rounded-2xl h-full flex flex-col justify-center relative overflow-hidden border border-brand-200 shadow-sm">
+                            <div class="absolute top-0 right-0 w-40 h-40 bg-brand-accent/15 rounded-full blur-3xl -mr-16 -mt-16 pointer-events-none"></div>
+
+                            <div class="relative z-10">
+                                <p class="text-brand-900/80 leading-relaxed text-lg">
+                                    Pelo segundo ano consecutivo, o diretor da ME Imprensa & Assessoria, Marcelo Ermel, pisou no palco para receber o Prêmio ARI de Assessoria de Imprensa (2º lugar) na categoria Gestão Privada, pelo trabalho desenvolvido junto à Universidade Luterana do Brasil (Ulbra) no ano de 2025, com o case “Cavalo Caramelo”.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row gap-8 items-stretch reveal delay-100">
+                    <div class="w-full md:w-1/3 flex-none">
+                        <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer h-full min-h-[320px]">
+                            <img src="./img/arp.jpeg" alt="ME Imprensa" class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700">
+                            <div class="absolute inset-0 bg-brand-900/10"></div>
+                            <div class="absolute inset-0 bg-black/60 group-hover:bg-black/40 transition-colors duration-300"></div>
+                            <div class="absolute bottom-0 left-0 p-8 w-full">
+                                <span class="text-brand-accent text-xs font-bold tracking-wider uppercase mb-2 block">Reconhecimento</span>
+                                <h4 class="text-white text-xl font-bold mb-2">Finalista Salão ARP</h4>
+                                <p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+                                    +50 jornalistas
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="w-full md:w-2/3 relative">
+                        <div class="bg-brand-75 p-8 md:p-10 rounded-2xl h-full flex flex-col justify-center relative overflow-hidden border border-brand-200 shadow-sm">
+                            <div class="absolute top-0 right-0 w-40 h-40 bg-brand-accent/15 rounded-full blur-3xl -mr-16 -mt-16 pointer-events-none"></div>
+
+                            <div class="relative z-10">
+                                
+                                <p class="text-brand-900/80 leading-relaxed mb-6 text-lg">
+                                    O trabalho desenvolvido pela ME Imprensa & Assessoria junto à Ulbra durante a enchente de 2024 rendeu um lugar entre os finalistas no Salão ARP. O case “O Maior Abrigo do RS” concorreu na categoria Bravos RS, uma das maiores honrarias do Estado.
+                                </p>
+
+                                <div class="border-l-4 border-brand-accent pl-6 py-4 bg-white/80 rounded-r-xl shadow-sm">
+                                    <p class="text-brand-900 font-bold italic leading-relaxed text-lg">
+                                        "Estar entre os finalistas é um reconhecimento extraordinário ao trabalho desempenhado (...) quando a Ulbra foi um exemplo de acolhimento com humanidade"
+                                    </p>
+                                    <span class="text-sm text-gray-600 mt-2 block font-normal">
+                                        — Marcelo Ermel, diretor da ME Imprensa & Assessoria.
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="w-full h-1 bg-gradient-to-r from-transparent via-brand-accent/30 to-transparent"></div>
+
+    <section id="clientes" class="py-20 bg-gray-50">
+        <div class="max-w-screen-xl mx-auto px-4">
+            <div class="text-center mb-12 reveal">
+                <h2 class="text-brand-accent font-bold tracking-widest uppercase text-sm mb-2">Confiança</h2>
+                <h3 class="text-3xl font-bold text-brand-900">Clientes</h3>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 items-center justify-items-center reveal delay-100">
+                
+                <div class="w-full h-32 bg-white rounded-xl shadow-sm border border-gray-100 flex items-center justify-center p-6 group hover:shadow-md transition-all duration-300">
+                    <img src="./img/millpar.jpeg" 
+                         alt="Parceiro 1" 
+                         class="max-w-full max-h-full object-contain">
+                </div>
+
+                <div class="w-full h-32 bg-white rounded-xl shadow-sm border border-gray-100 flex items-center justify-center p-6 group hover:shadow-md transition-all duration-300">
+                    <img src="./img/ank.jpeg" 
+                         alt="Parceiro 2" 
+                         class="max-w-full max-h-full object-contain">
+                </div>
+
+                <div class="w-full h-32 bg-white rounded-xl shadow-sm border border-gray-100 flex items-center justify-center p-6 group hover:shadow-md transition-all duration-300">
+                    <img src="./img/ulbra.jpeg" 
+                         alt="Parceiro 3" 
+                         class="max-w-full max-h-full object-contain">
+                </div>
+
+                <div class="w-full h-32 bg-white rounded-xl shadow-sm border border-gray-100 flex items-center justify-center p-6 group hover:shadow-md transition-all duration-300">
+                    <img src="./img/ultec.jpeg" 
+                         alt="Parceiro 4" 
+                         class="max-w-full max-h-full object-contain">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="w-full h-1 bg-gradient-to-r from-transparent via-brand-accent/30 to-transparent"></div>
+
+    <section id="contato" class="py-24 bg-white">
+        <div class="max-w-screen-xl mx-auto px-4">
+            <div class="bg-brand-900 rounded-3xl p-8 md:p-16 shadow-2xl reveal relative overflow-hidden text-center">
+                
+                <div class="absolute top-0 right-0 w-96 h-96 bg-brand-accent/20 rounded-full blur-3xl -mr-20 -mt-20 pointer-events-none"></div>
+                <div class="absolute bottom-0 left-0 w-64 h-64 bg-blue-500/20 rounded-full blur-3xl -ml-10 -mb-10 pointer-events-none"></div>
+
+                <div class="relative z-10 max-w-3xl mx-auto">
+                    
+                    <h2 class="text-brand-accent font-bold tracking-widest uppercase text-sm mb-4">Contato</h2>
+                    <h3 class="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">Vamos construir <br>sua reputação?</h3>
+                    <p class="text-gray-300 mb-10 text-lg font-light leading-relaxed">
+                        Entre em contato para agendarmos uma reunião de diagnóstico. Estamos prontos para ouvir seus desafios e propor soluções estratégicas.
+                    </p>
+
+                    <div class="flex flex-col md:flex-row justify-center gap-6">
+                        
+                        <a href="https://wa.me/5551999579829" class="flex items-center justify-center gap-4 p-5 bg-brand-accent text-white rounded-2xl hover:bg-white hover:text-brand-900 hover:-translate-y-1 transition-all duration-300 group shadow-lg min-w-[280px]">
+                            <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center group-hover:bg-brand-900/10 group-hover:text-brand-900 transition-colors">
+                                <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            </div>
+                            <div class="text-left">
+                                <p class="text-xs uppercase tracking-wider opacity-90 mb-0.5">Falar Agora</p>
+                                <p class="font-bold text-xl">(51) 99957-9829</p>
+                            </div>
+                        </a>
+                        
+                        <div class="flex items-center justify-center gap-4 p-5 bg-white/5 border border-white/10 rounded-2xl backdrop-blur-sm min-w-[280px]">
+                            <div class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-white">
+                                <i class="fa-solid fa-location-dot text-xl"></i>
+                            </div>
+                            <div class="text-left">
+                                <p class="text-xs text-gray-400 uppercase tracking-wider mb-0.5">Localização</p>
+                                <p class="font-bold text-xl text-white">Porto Alegre, RS</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brand-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-screen-xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-3">
+                <span class="text-white font-bold text-xl">ME Imprensa</span>
+            </div>
+            <div class="text-sm">
+                &copy; 2025 ME Imprensa & Assessoria.
+            </div>
+            <div class="flex gap-4">
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-linkedin text-xl"></i></a>
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-instagram text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5551999579829" target="_blank" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center hover:bg-green-600 hover:scale-110 transition-all duration-300 animate-bounce-slow" title="Fale conosco no WhatsApp">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script>
+        // Menu Mobile Toggle
+        function toggleMenu() {
+            const menu = document.getElementById('navbar-sticky');
+            menu.classList.toggle('hidden');
+        }
+
+        // Fechar menu ao clicar
+        document.querySelectorAll('#navbar-sticky a').forEach(link => {
+            link.addEventListener('click', () => {
+                const menu = document.getElementById('navbar-sticky');
+                if (!menu.classList.contains('hidden')) {
+                    menu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Efeito de Scroll no Navbar
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 10) {
+                navbar.classList.add('shadow-md', 'bg-white/95');
+                navbar.classList.remove('bg-white/0'); 
+            } else {
+                navbar.classList.remove('shadow-md', 'bg-white/95');
+                navbar.classList.add('bg-white/90'); 
+            }
+        });
+
+        // Animação de Scroll Reveal
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal();
+    </script>
+</body>
+</html>
